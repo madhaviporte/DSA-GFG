@@ -4,9 +4,9 @@ class Solution {
         int n = arr.length;
         int max = -1;
         for(int i=0; i<n; i++){
-           if(arr[i]>max){
-               max = arr[i];
-           }
+            if(arr[i]>max){
+                max = arr[i];
+            }
         }
         int Smax = -1;
         for(int i=0; i<n; i++){
